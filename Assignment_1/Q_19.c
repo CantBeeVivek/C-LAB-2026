@@ -5,7 +5,7 @@ int main()
     printf("Enter your letter:");
     scanf(" %c", &c);
 
-    if('a'<=c && c>='z'){
+    if('a'<=c && c<='z'){
         printf("Is a small case letter");
     }
     else {
