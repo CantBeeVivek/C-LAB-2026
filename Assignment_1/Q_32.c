@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <limits.h>
 int main() {
     
     int n, i, max, second_max;
@@ -16,9 +17,9 @@ int main() {
         scanf("%d", &arr[i]);
     }
 
-    max = second_max = arr[0];
+    max = second_max = INT_MIN;
 
-    for (i = 1; i < n; i++) {
+    for (i = 0; i < n; i++) {
         if (arr[i] > max) {
             second_max = max;
             max = arr[i];
